@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: #343045;
+  --color-foreground: #ffffff;
+  --font-sans: var(--font-montserrat), ui-sans-serif, system-ui, sans-serif;
+  
+  --color-hydra-dark: #343045;
+  --color-hydra-darker: #211e2e;
+  --color-hydra-light: #c0b7e8;
+  --color-hydra-linear: #8176af;
+  
+  --color-violet-dark: #343045;
+  --color-violet: #c0b7e8;
+}
+
+@utility bg-hydra-gradient {
+  background: linear-gradient(90deg, #8176af 0%, #c0b7e8 100%);
+}
+
+@utility text-hydra-gradient {
+  background: linear-gradient(90deg, #8176af 0%, #c0b7e8 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+body {
+  background-color: var(--color-background);
+  color: var(--color-foreground);
+  overflow-x: hidden;
+}
